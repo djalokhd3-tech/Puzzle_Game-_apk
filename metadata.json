@@ -1,0 +1,6 @@
+{
+  "name": "Vista Jigsaw",
+  "description": "An offline 50-level scenic jigsaw puzzle game featuring cozy cabins, landmarks, and landscapes with escalating grids and piece rotation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
